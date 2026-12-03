@@ -1,9 +1,9 @@
-
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/widget_previews.dart';
-import 'main.dart';
 
-@Preview(name: 'Main File')
-Widget mainPreview() {
-  return const MyApp();
+import 'app/app.dart';
+
+@Preview(name: 'Todo App')
+Widget todoAppPreview() {
+  return const TodoApp();
 }
